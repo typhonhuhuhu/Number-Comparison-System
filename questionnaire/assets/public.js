@@ -56,7 +56,7 @@ async function load() {
     notice.hidden = true;
   } catch (error) {
     notice.hidden = false; notice.className = "alert error";
-    notice.replaceChildren(el("p", "", error.message));
+    notice.replaceChildren(el("p", "", error.status === 401 || error.status === 403 ? "问卷还在准备中，暂未开放提交。请稍后再来。" : error.message));
     const retry = el("button", "text-button", "重试连接"); retry.type = "button";
     retry.addEventListener("click", load); notice.append(retry);
     button.textContent = "暂未开放提交";
