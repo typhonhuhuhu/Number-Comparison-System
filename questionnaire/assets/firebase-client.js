@@ -29,7 +29,7 @@ export function makeSubmission(site, values, nickname, consent) {
 }
 
 export class FirebaseClient {
-  constructor(config, fetcher = globalThis.fetch) {
+  constructor(config, fetcher = globalThis.fetch.bind(globalThis)) {
     const base = new URL(config.databaseURL);
     if (base.protocol !== "https:" || !/\.(firebasedatabase\.app|firebaseio\.com)$/.test(base.hostname) || base.pathname !== "/" || base.search || base.username || base.password) throw new Error("Firebase 数据库地址无效。");
     if (!config.apiKey) throw new Error("Firebase 配置尚未完成。");
