@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://zhajinhua-game-bfeff-default-rtdb.asia-southeast1.firebasedatabase.app https://identitytoolkit.googleapis.com; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="一份安静的交友问卷，从日常的小事开始认识彼此。回答仅由网站管理者查看。">
+  <title>见字如面</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/leaf.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/public.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./">
+      <img src="./assets/leaf.svg" width="30" height="30" alt="">
+      <span>见字如面</span>
+    </a>
+    <span class="header-note">一份小小的相识邀请</span>
+  </header>
+  <main id="main" class="wrap questionnaire-layout">
+    
+  <aside class="invitation">
+    <span class="eyebrow">从一句「你好」开始</span>
+    <h1>你好，<br>很高兴在这里<br>遇见你<span class="accent">。</span></h1>
+    <p class="intro">不必急着介绍自己，也不需要标准答案。挑几个想聊的话题，想说什么说什么</p>
+    <div class="invitation-rule"></div>
+    <p class="quiet-note">关于生活，关于你，<br>也关于我们可能的相遇。</p>
+    <div class="privacy-note">
+      <span class="privacy-icon" aria-hidden="true">✳</span>
+      <div><strong>这是一次私下的交流</strong><p>你的昵称和回答仅由网站管理者查看，不会公开展示。只分享让你感到自在的内容就好。</p></div>
+    </div>
+    <span class="side-caption">不需要完美的答案，真实就很好。</span>
+  </aside>
+  <section class="form-panel" aria-labelledby="form-title">
+    
+    
+      <div class="form-heading">
+        <span class="eyebrow">留一点时间，聊聊你</span>
+        <h2 id="form-title">从你想说的开始</h2>
+        <p>所有问题与昵称都可以跳过，也可以只回答一个问题。</p>
+      </div>
+      
+      <form method="post" action="./" data-questionnaire>
+        
+          <div class="question">
+            <label for="answer_daily_life">最近的生活，是什么样子的？ <span class="optional">选填</span></label>
+            <p class="field-hint" id="hint_daily_life">比如你最近的想法、正在做的事，或一个普通的周末。</p>
+            <textarea id="answer_daily_life" name="answer_daily_life" rows="3" maxlength="2000" placeholder="想到什么，就写些什么……" aria-describedby="hint_daily_life" data-answer></textarea>
+            <div class="field-meta"><span>可以留空</span><span data-count-for="answer_daily_life">0 / 2000</span></div>
+          </div>
+        
+          <div class="question">
+            <label for="answer_question_d2a23695dd44">你最喜欢的一本书是什么？可以说说是为什么吗？ <span class="optional">选填</span></label>
+            <p class="field-hint" id="hint_question_d2a23695dd44">如果多本书也欢迎！</p>
+            <textarea id="answer_question_d2a23695dd44" name="answer_question_d2a23695dd44" rows="3" maxlength="2000" placeholder="想到什么，就写些什么……" aria-describedby="hint_question_d2a23695dd44" data-answer></textarea>
+            <div class="field-meta"><span>可以留空</span><span data-count-for="answer_question_d2a23695dd44">0 / 2000</span></div>
+          </div>
+        
+          <div class="question">
+            <label for="answer_question_400f404ab3a2">你觉得这段文字怎么样？你可以评分，可以用一些话描述，用你喜欢的方式 <span class="optional">选填</span></label>
+            <p class="field-hint" id="hint_question_400f404ab3a2">前几天骑车路过图书馆，秋风刮得正紧，卷起金黄的银杏叶；叶子纷飞，像雪一样打在身上。稀疏的路灯间，影影绰绰几株光秃秃的树。憋着气骑过叶雨，直到纯黑色的夜里停下了车，抬起僵硬的双手，我才知道，我刚刚穿过了秋天。</p>
+            <textarea id="answer_question_400f404ab3a2" name="answer_question_400f404ab3a2" rows="3" maxlength="2000" placeholder="想到什么，就写些什么……" aria-describedby="hint_question_400f404ab3a2" data-answer></textarea>
+            <div class="field-meta"><span>可以留空</span><span data-count-for="answer_question_400f404ab3a2">0 / 2000</span></div>
+          </div>
+        
+        <div class="contact-section">
+          <span class="eyebrow">如果愿意，再留一个联系的可能</span>
+          <label for="nickname">你的小红书昵称 <span class="optional">选填</span></label>
+          <p class="field-hint" id="nickname-hint">方便之后找到你；不填写也可以提交回答。</p>
+          <input id="nickname" name="nickname" type="text" maxlength="80" placeholder="在小红书，怎么称呼你？" aria-describedby="nickname-hint" value="" autocomplete="off">
+        </div>
+        <div class="submit-section">
+          <label class="consent"><input type="checkbox" name="consent" value="yes" required ><span>我已了解：昵称和回答仅由网站管理者查看。</span></label>
+          <div class="submit-row"><span class="progress" data-progress>按自己的节奏填写就好</span><button class="button" type="submit" data-submit disabled>把这份回答交给你</button></div>
+          <p class="submit-note">至少留下一条回答或昵称即可，无需注册。</p>
+        </div>
+      </form>
+    
+  </section>
+
+  <noscript><p>请开启 JavaScript 后填写和提交问卷。</p></noscript></main>
+  <footer class="site-footer wrap">
+    <span>真诚相遇，慢慢了解。</span>
+    <div class="footer-links">
+      
+      <a href="./admin.html">管理入口</a>
+    </div>
+  </footer>
+</body>
+</html>
